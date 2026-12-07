@@ -1,32 +1,55 @@
-<!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MYROOM — антикафе №1 в Алматы</title><meta name="description" content="MYROOM — антикафе в Алматы: караоке, кинозал, Just Dance, теннис, кикер, хоккей, настольные игры. Биокомбинатская 9.">
-<meta name="theme-color" content="#0d0708"><link rel="icon" href="img/fav.png">
-<link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/base.css">
-<style>:root{--bg:#0d0708;--fg:#f3f3ff;--acc:#ff2e3e;--acc2:#ffd400;--card:#12121c;--line:rgba(255,255,255,.1)}</style></head>
-<body class="sk-neon">
-<header class="nav"><a class="logo" href="#top">MY<b style='color:var(--acc)'>ROOM</b></a><div class="lang"><button data-l="kz">KZ</button><button data-l="ru">RU</button></div><a class="navcta" href="#book"><span data-ru="Записаться">Жазылу</span></a></header>
-<section class="hero" id="top"><div class="wrap hero-in">
-  <div class="htxt"><p class="kicker"><span data-ru="Антикафе">Антикафе</span><span data-ru="Место для друзей">Достарға арналған орын</span></p>
-  <h1><span data-ru="Антикафе">Алматыдағы</span><b data-ru="№1 в Алматы.">№1 антикафе.</b></h1>
-  <p class="lead" data-ru="Караоке, кинозал, Just Dance, теннис, кикер, хоккей и настольные игры — всё в одном месте для вашей компании.">Караоке, кинозал, Just Dance, теннис, кикер, хоккей және үстел ойындары — компанияңызға бәрі бір жерде.</p>
-  <div class="btns"><a class="btn acc" href="#book"><span data-ru="Забронировать">Брондау</span></a><a class="btn ghost" href="#game"><span data-ru="Соберите стол">Үстел жинаңыз</span></a></div></div>
-  <div class="fan"><figure class="card c0"><img src="img/p0.webp" alt=""></figure><figure class="card c1"><img src="img/p11.webp" alt=""></figure><figure class="card c2"><img src="img/p6.webp" alt=""></figure></div>
-</div><div class="wrap stats"><div class="st"><b>32K</b><span data-ru="подписчиков">жазылушы</span></div><div class="st"><b>7+</b><span data-ru="развлечений внутри">ойын-сауық ішінде</span></div></div></section>
-<section class="offers"><div class="wrap"><h2 class="rv"><span data-ru="Чем">Немен</span><b data-ru="заняться.">айналысамыз.</b></h2>
-<div class="ofg"><article class="of rv"><span class="ofn">01</span><div><h3 data-ru="Караоке">Караоке</h3></div></article><article class="of rv"><span class="ofn">02</span><div><h3 data-ru="Кинозал">Кинозал</h3></div></article><article class="of rv"><span class="ofn">03</span><div><h3 data-ru="Just Dance">Just Dance</h3></div></article><article class="of rv"><span class="ofn">04</span><div><h3 data-ru="Настольный теннис">Үстел теннисі</h3></div></article><article class="of rv"><span class="ofn">05</span><div><h3 data-ru="Кикер и хоккей">Кикер мен хоккей</h3></div></article><article class="of rv"><span class="ofn">06</span><div><h3 data-ru="Настольные игры">Үстел ойындары</h3><p data-ru="Есть ведущий игр">Ойын жүргізушісі бар</p></div></article></div></div></section>
-<section class="game" id="game"><div class="wrap game-in"><div class="gtxt"><h2><span data-ru="Сколько вас?">Неше адамсыз?</span><b data-ru="Соберём стол.">Үстел жинаймыз.</b></h2><p data-ru="Двигайте ползунок — стол растёт вместе с компанией. Потом оставьте заявку ниже.">Жүгірткіні жылжытыңыз — үстел компанияңызбен бірге өседі. Сосын төменде өтінім қалдырыңыз.</p></div><div class="tb"><div class="count"><output id="n">6</output><input id="range" type="range" min="2" max="30" value="6"></div><svg id="tbl" viewBox="0 0 400 280"></svg><p class="tcap" id="tcap"></p></div></div></section>
-<section class="gal"><div class="wrap"><h2 class="rv"><span data-ru="Это">Бұл —</span><b data-ru="мы.">біз.</b></h2><div class="galg"><figure class="rv"><img src="img/p2.webp" alt=""></figure><figure class="rv"><img src="img/p3.webp" alt=""></figure><figure class="rv"><img src="img/p5.webp" alt=""></figure><figure class="rv"><img src="img/p9.webp" alt=""></figure><figure class="rv"><img src="img/p10.webp" alt=""></figure><figure class="rv"><img src="img/p8.webp" alt=""></figure><figure class="rv"><img src="img/p1.webp" alt=""></figure></div></div></section>
-<section class="book" id="book"><div class="wrap book-in"><div><h2><span data-ru="Оставьте">Өтінім</span><b data-ru="заявку.">қалдырыңыз.</b></h2><p data-ru="Заполните пару полей — сообщение уйдёт администратору готовым.">Бірнеше жолды толтырыңыз — хабарлама әкімшіге дайын күйде кетеді.</p></div><form class="bk" id="bk" onsubmit="return false">
-  <p class="lbl"><span data-ru="Что интересует">Не қызықтырады</span></p><div class="chips" id="chips"><button type="button" data-v="Просто отдохнуть" data-ru="Просто отдохнуть">Жай демалу</button><button type="button" data-v="День рождения" data-ru="День рождения">Туған күн</button><button type="button" data-v="Новый год" data-ru="Новый год">Жаңа жыл</button><button type="button" data-v="Весь филиал для компании" data-ru="Весь филиал для компании">Бүкіл филиал компанияға</button></div>
-  <div class="ff"><label><span data-ru="Дата">Күні</span><input type="date" data-k="date"></label><label><span data-ru="Время">Уақыты</span><input type="time" data-k="time"></label><label><span data-ru="Сколько человек">Неше адам</span><input type="number" min="1" inputmode="numeric" data-k="people" placeholder="4"></label><label><span data-ru="Имя">Аты</span><input data-k="name" autocomplete="name"></label></div>
-  <button class="btn acc big" id="send"><span data-ru="Отправить в WhatsApp">WhatsApp-қа жіберу</span></button>
-  
-</form></div></section>
-<section class="visit"><div class="wrap visit-in"><div><h2><span>Ждём</span><b data-ru="вас.">сізді.</b></h2><dl><dt><span data-ru="Адрес">Мекенжай</span></dt><dd><span data-ru="Биокомбинатская, 9">Биокомбинат көшесі, 9</span></dd><dt><span data-ru="Телефон">Телефон</span></dt><dd><a href="tel:+77085014444">+7 708 501 44 44</a></dd><dt>Instagram</dt><dd><a href="https://instagram.com/myroom.almaty" target="_blank" rel="noopener">@myroom.almaty</a></dd></dl><div class="btns"><a class="btn acc" href="https://2gis.kz/almaty/search/MyRoom%20%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0%D1%84%D0%B5" target="_blank" rel="noopener"><span data-ru="Маршрут в 2GIS">2GIS-те бағыт</span></a><a class="btn ghost" href="#book"><span data-ru="Записаться">Жазылу</span></a></div></div>
-<figure class="rv"><img src="img/p6.webp" alt=""></figure></div></section>
-<footer><div class="wrap">MY<b style='color:var(--acc)'>ROOM</b> · <span data-ru="Алматы">Алматы</span></div></footer>
-<a class="fab" href="https://wa.me/77085014444" target="_blank" rel="noopener" aria-label="contact"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg></a>
-<div class="toast" id="toast"></div>
-<script>window.CFG={"wa": "77085014444", "walink": "https://wa.me/77085014444", "ig": "myroom.almaty", "name": "MYROOM", "game": "table", "gp": {"max": 30}};window.TX={"copied": ["Сообщение скопировано — вставьте в Direct", "Хабарлама көшірілді — Direct-ке қойыңыз"], "rx_wait": ["Ждите…", "Күтіңіз…"], "rx_go": ["ЖМИ!", "БАС!"], "rx_false": ["Фальстарт! Ещё раз", "Фальстарт! Тағы бір рет"], "rx_ms": ["Ваша реакция", "Реакцияңыз"], "rx_best": ["Лучшее", "Ең жақсы"], "rx_again": ["Ещё раз", "Тағы"], "rx_r": [["Пилот F1 🏆", "F1 ұшқышы 🏆"], ["Отлично!", "Керемет!"], ["Неплохо", "Жаман емес"], ["Нужна тренировка — приходите 😉", "Жаттығу керек — келіңіз 😉"]], "lk_hi": ["Больше", "Үлкенірек"], "lk_lo": ["Меньше", "Кішірек"], "lk_ok": ["Вы сбежали! 🔓", "Қашып шықтыңыз! 🔓"], "lk_fail": ["Не успели… Код был", "Үлгермедіңіз… Код:"], "lk_left": ["Попыток", "Мүмкіндік"], "lk_clue": ["Подсказка: сумма цифр —", "Кеңес: цифрлар қосындысы —"], "tg_score": ["Очки", "Ұпай"], "tg_tap": ["Нажмите, чтобы бросить", "Лақтыру үшін басыңыз"], "tg_end": ["Итог", "Нәтиже"], "tb_n": [["гость", "гостя", "гостей"], "қонақ"], "tb_s": [["уютный стол", "большая компания", "весь зал"], ["жайлы үстел", "үлкен компания", "бүкіл зал"]], "bq_pick": ["Букет", "Гүлшоқ"], "bd_zones": {"arm": ["Рука", "Қол"], "forearm": ["Предплечье", "Білек"], "chest": ["Грудь", "Кеуде"], "back": ["Спина", "Арқа"], "leg": ["Нога", "Аяқ"], "neck": ["Шея", "Мойын"], "ribs": ["Рёбра", "Қабырға"]}, "bd_pick": ["Выберите место", "Орынды таңдаңыз"], "bl_go": ["Старт!", "Бастау!"], "bl_end": ["Шариков", "Шар"], "bl_again": ["Ещё раз", "Тағы"], "bn_ratio": ["Пропорция", "Пропорция"], "bn_area": ["площадь", "ауданы"]}</script>
-<script src="assets/app.js"></script></body></html>
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MYROOM — антикафе №1 в Алматы · место для друзей · 1 000 ₸ в час</title>
+<meta name="description" content="MYROOM: караоке, кинозал, Just Dance, теннис, кикер, хоккей, настольные игры, приставки, VIP-комнаты. Всего 1 000 ₸ в час. Имениннику вход бесплатный. Биокомбинатская 9, Маркова 43.">
+<meta name="theme-color" content="#e3202d"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🎤</text></svg>">
+<link rel="stylesheet" href="assets/core.css"><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header class="top"><a class="logo" href="#top">MY<span>ROOM</span></a><div class="tools"><button data-lang="ru" class="on">RU</button><button data-lang="kz">KZ</button><button class="snd" aria-label="Звук"><i></i><i></i><i></i></button></div></header>
+
+<section class="hero" id="top">
+ <div class="panel p1"><img src="img/sign.webp" alt="MYROOM — место для друзей"><span class="bub" data-kz="30 секундта қалай керемет уақыт өткізуге болатынын көрсетеміз!">Покажем, как за 30 сек можно круто провести время!</span></div>
+ <div class="panel p2">
+  <p class="tag" data-kz="АЛМАТЫДАҒЫ №1 АНТИКАФЕ">АНТИКАФЕ №1 В АЛМАТЫ</p>
+  <h1>MYROOM<br><em data-kz="достар үшін орын">место для друзей</em></h1>
+  <div class="price"><b>1 000 ₸</b><span data-kz="сағатына">в час</span></div>
+ </div>
+ <div class="panel p3"><img src="img/comp.webp" alt=""><span class="bub r" data-kz="Сенімен бірге қалғысы келетін компания іздеп жүрсің бе?">Ты ищешь компанию, с которой захочет остаться?</span></div>
+</section>
+
+<section class="dice" id="dice">
+ <div class="dc-t"><h2 class="h" data-kz="Не істейміз? Сүйекті лақтыр!">Чем займёмся? Кидай кубик!</h2><p data-kz="Скучать точно не будет — сүйек шешсін.">Скучно точно не будет — пусть решит кубик.</p></div>
+ <div class="dc"><button class="cube" id="cube"><span id="face">🎲</span></button><div class="out" id="out"><b id="act" data-kz="Басып көр">Нажми на кубик</b><small id="actd"></small></div></div>
+ <ul class="all"><li>🎤 <span data-kz="Караоке">Караоке</span></li><li>🎬 <span data-kz="Кинозал">Кинозал</span></li><li>💃 Just Dance</li><li>🏓 <span data-kz="Теннис">Теннис</span></li><li>⚽ <span data-kz="Кикер">Кикер</span></li><li>🏒 <span data-kz="Хоккей">Хоккей</span></li><li>🎲 <span data-kz="Үстел ойындары">Настольные игры</span></li><li>🎮 <span data-kz="Приставкалар">Приставки</span></li><li>👑 <span data-kz="VIP бөлмелер">VIP-комнаты</span></li></ul>
+</section>
+
+<section class="bd">
+ <div class="comic rv">
+  <img src="img/bd.webp" alt="Скидка 100% на день рождения">
+  <div><p class="tag" data-kz="ТУҒАН КҮНГЕ">НА ДЕНЬ РОЖДЕНИЯ</p><h2 class="big">100%</h2><p data-kz="Туған күніңді MYROOM-да атап өт, ал туған күн иесі кіру үшін бір тиын да төлемейді! 🥳">Отмечай свой праздник в MYROOM, а за вход именинник не платит ни тенге! 🥳</p></div>
+ </div>
+ <div class="comic y rv">
+  <div><p class="tag" data-kz="БРОН ПАКЕТТЕРІ">ПАКЕТЫ БРОНИ</p><h2 data-kz="Бүкіл филиал — тек сенің компанияң үшін!">Весь филиал только для вашей компании!</h2><p data-kz="Маркова, 43 филиалын толық брондаңыз. 3 немесе 5 сағаттық пакетті таңдаңыз.">Забронируйте весь филиал на Маркова, 43. Выбирайте пакет на 3 или 5 часов.</p></div>
+  <img src="img/pack.webp" alt="Пакеты брони">
+ </div>
+</section>
+
+<section class="comm">
+ <h2 class="h" data-kz="Бір ойын үшін келесің. Адамдар үшін қаласың. ❤️">Ты можешь прийти ради одной игры. Но остаться — ради людей. ❤️</h2>
+ <p data-kz="MYROOM-да әркім қызығушылығы бойынша компания табады: бизнес-ойындардан стратегияға, психологиялық ойындар мен интеллектуалды кездесулерге дейін.">В MYROOM каждый находит компанию по интересам: от бизнес-игр до стратегий, психологических игр и интеллектуальных встреч.</p>
+ <div class="strip"><img src="img/nar1.webp" alt="Турнир Naruto" class="rv"><img src="img/nar2.webp" alt="День Наруто" class="rv"><img src="img/first.webp" alt="Первый раз в MYROOM" class="rv"><img src="img/party.webp" alt="" class="rv"></div>
+ <p class="hand" data-kz="Қандай комьюнитиге қосылар едің? Бізге жаз 💬">В какое комьюнити ты бы вступил(а)? Напиши нам 💬</p>
+</section>
+
+<section class="book" id="book">
+ <div class="form rv">
+  <h2 data-kz="Достарыңды жина да, бізге кел! ❤">Собирай друзей и приходи к нам! ❤</h2>
+  <label><span data-kz="Филиал">Филиал</span><div class="seg" id="br"><button class="on" data-v="Биокомбинатская, 9">Биокомбинатская, 9</button><button data-v="Маркова, 43">Маркова, 43</button></div></label>
+  <label><span data-kz="Себеп">Повод</span><div class="seg" id="why"><button class="on" data-v="Просто отдохнуть" data-kz="Жай демалу">Просто отдохнуть</button><button data-v="День рождения" data-kz="Туған күн">День рождения</button><button data-v="Весь филиал (пакет 3/5 часов)" data-kz="Бүкіл филиал">Весь филиал</button></div></label>
+  <div class="two"><label><span data-kz="Адам">Человек</span><input id="n" type="number" value="6" min="1" max="60"></label><label><span data-kz="Күні">Дата</span><input id="d" type="date"></label></div>
+  <button class="btn" id="go" data-kz="WhatsApp-қа жіберу">Отправить в WhatsApp</button>
+ </div>
+ <div class="info rv"><img src="img/kicker.webp" alt=""><div><b>Биокомбинатская, 9</b><b>Маркова, 43</b><div class="links"><a href="https://wa.me/77085014444" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/myroom.almaty" target="_blank" rel="noopener">@myroom.almaty</a><a href="https://2gis.kz/almaty/search/MyRoom%20%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0%D1%84%D0%B5" target="_blank" rel="noopener">2GIS</a></div></div></div>
+</section>
+<button id="sndhint" class="hint" data-kz="🔊 Дыбысты қос">🔊 Включи звук</button>
+<script src="assets/core.js"></script><script src="assets/app.js"></script>
+</body></html>
